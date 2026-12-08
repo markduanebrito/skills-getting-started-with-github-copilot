@@ -1,0 +1,22 @@
+{
+	"default": {
+		"tools": [
+			"codebase",
+			"fileSearch",
+			"textSearch",
+			"readFile",
+			"listDirectory",
+			"applyPatch",
+			"insertEdit",
+			"replaceString",
+			"createFile",
+			"runInTerminal",
+			"runTask",
+			"fetch",
+			"problems",
+			"todo"
+		],
+		"description": "Default workspace tools for searching, reading, editing, running tasks, fetching web content, reviewing diagnostics, and managing todos.",
+		"icon": "tools"
+	}
+}
